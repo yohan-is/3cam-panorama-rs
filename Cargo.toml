@@ -1,0 +1,12 @@
+[package]
+name = "pano"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "0.38.1", default-features = false, features = ["glow", "default_fonts"] }
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png"] }
+nokhwa = { version = "0.10.11", features = ["input-native"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tract-tflite = "0.23.12"

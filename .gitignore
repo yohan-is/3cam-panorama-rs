@@ -1,0 +1,5 @@
+/target
+/out
+# 지금은 쓰지 않는 제스처 모델
+/models/gesture_embedder.tflite
+/models/canned_gesture_classifier.tflite

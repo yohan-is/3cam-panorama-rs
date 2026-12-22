@@ -1,0 +1,3 @@
+# VC++ 런타임을 exe 안에 포함 (상대 PC에 런타임이 없어도 실행됨)
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
